@@ -1,0 +1,925 @@
+### Capital Complementarity, Utility Restructuring, and Equilibrium Breakdown in Essential Labor Markets
+
+### Microfoundations of Essential Labor Supply and Technology-Driven Market Recovery in the Post-Work Era
+
+### Introduction
+
+Imagine a future in which people receive enough income to live comfortably without working. Would anyone still be willing to take on essential jobs such as hospital care, sanitation, and elderly care?
+
+This is not a moral question, but an economic one that can be formulated precisely. As the level of income security rises, what wage must be offered to induce the first worker to enter the market, and what is the highest wage that service providers can afford to pay? If these two figures no longer overlap in a way that permits positive employment, the entire market for essential labor may cease to function.
+
+This paper develops a tractable model to answer three questions: when individuals are willing to work, when market transactions become possible, and why the resumption of transactions may still be insufficient to meet essential service requirements.
+
+It further demonstrates that artificial intelligence can help restore a broken labor market through two distinct channels: reducing workers' required compensation by making work less burdensome, and increasing employers' willingness to pay by making each hour of labor more productive.
+
+Regardless of one's familiarity with economics, these mechanisms provide a useful framework for understanding a society with universal basic income (UBI).
+
+### Abstract
+
+As access to basic necessities becomes increasingly independent of employment, essential services that continue to require human participation may encounter difficulties in recruiting workers. This paper develops a competitive partial-equilibrium model to distinguish three conditions: when individuals are willing to enter employment, when positive market transactions are possible, and when the resulting transaction volume is sufficient to sustain a minimum level of essential services.
+
+Under the assumptions that consumption utility is separable from leisure and work-experience utility, the marginal utility of consumption is strictly diminishing, and the initial net marginal utility cost of labor is positive and independent of transfer payments, an increase in nonlabor income raises an individual's marginal reservation wage. The market-entry threshold is determined by the lower tail of the reservation-wage distribution among potential workers.
+
+When inverse labor supply is continuous and strictly increasing and inverse labor demand is strictly decreasing, the market can sustain only zero transactions if the initial marginal compensation requirement is no lower than the effective willingness to pay. AI capital can narrow this gap either by improving the experience of work or by increasing the value of labor's marginal product. A unique interior equilibrium exists when the initial willingness to pay exceeds the compensation requirement, while the opposite inequality holds at the upper bound of labor supply.
+
+Essential services are subject to an additional quantity constraint. For a given minimum service target, this paper derives a payment condition evaluated at the labor input required to meet that target. When initial equilibrium output is zero, the minimum service target is strictly positive, and equilibrium output is continuous, there exists an interval immediately following market recovery in which service provision remains insufficient. This establishes a distinction between the capital investment required to restore market transactions and the investment required to ensure adequate service provision.
+
+Keywords: Post-work society; essential labor; reservation wages; capital complementarity; work experience; partial equilibrium; essential service provision
+
+### 1\. Statement of the Problem
+
+A care facility may simultaneously face three circumstances. Its residents require daily care; the facility has funds available to hire workers; yet qualified caregivers consider the available compensation insufficient to offset the burdens of night shifts, physical exertion, and emotional stress.
+
+After the introduction of assistive technologies, the facility may finally succeed in staffing its first night shift. Nevertheless, it may remain far from having enough qualified personnel to cover every essential shift.
+
+This paper defines the post-work condition as an institutional setting in which access to basic necessities becomes substantially less dependent on wage income. Its analysis is restricted to tasks that, within a given period, continue to require human labor and are subject to explicit minimum service requirements. Tasks that can already be fully automated, as well as services retained solely because consumers prefer human participation, require separate models.
+
+The analysis holds consumption prices, alternative employment opportunities, and public payment arrangements fixed, initially treating real transfer payments and deployed AI capital as exogenous variables. All wages are expressed per effective hour of labor within the same period and under a common quality standard.
+
+The purpose of the theoretical results is to identify binding constraints and compare institutional scenarios. Whether a particular industry actually crosses the thresholds derived in this paper is an empirical question.
+
+A central distinction runs throughout the analysis: the amount of service that residents need, the amount that purchasers can afford, and the number of hours workers are willing to supply are determined by different conditions.
+
+Only by incorporating all three into the model can one determine whether a shortage arises from insufficient funding, inadequate participation incentives, or limited productive capacity.
+
+### 2\. When Are Individuals Willing to Work?
+
+### 2.1. Choice and Opportunity Cost
+
+Worker has a time endowment and may supply hours of labor in the market under consideration, where .
+
+Let denote exogenous nonlabor income, measured in units of the consumption good, and let denote the hourly wage actually received by the worker.
+
+The baseline model assumes no tax or contribution wedges and rules out changes in transfer-payment eligibility resulting from labor income.
+
+The worker chooses the number of hours that maximizes
+
+U_i(q_i;w,T_i,K)
+=
+u_i(T_i+wq_i)
++
+v_i(H_i-q_i)
++
+b_i(q_i,K).
+\\tag{1}
+
+Here, denotes deployed AI capital applicable to the task in question.
+
+Taking nonemployment as the reference point, work-experience utility is expressed as
+
+b_i(q_i,K)
+=
+g_i(e_i(q_i,K))
+-
+g_i(e_i(0,K)).
+
+This normalization ensures that if technology improves the experience of working and not working by an equal amount in utility terms, the common benefit is not incorrectly counted as an incentive to participate in employment.
+
+Assume that all relevant functions are twice continuously differentiable over the required domains, with one-sided derivatives at the endpoints, and that
+
+u_i'>0,\\qquad
+u_i''<0,\\qquad
+v_i'>0,\\qquad
+g_i'>0.
+
+Define the net marginal utility cost of supplying an additional hour of labor as
+
+d_i(q_i,K)
+=
+v_i'(H_i-q_i)
+-
+b_{iq}(q_i,K),
+
+where denotes the partial derivative of work-experience utility with respect to hours worked.
+
+If , the worker incurs both a loss of leisure and disutility from the work process itself. Even if , the utility derived from working may be insufficient to offset the loss of leisure.
+
+The following analysis assumes that
+
+d_i(0,K)>0,
+
+that is strictly concave in hours worked for positive wages, and that zero hours constitute the unique optimal choice at a zero wage.
+
+### 2.2. The Participation Threshold
+
+Differentiating utility with respect to hours worked and evaluating the right-hand derivative at zero yields
+
+U_{iq}
+=
+wu_i'(T_i+wq_i)
+-
+d_i(q_i,K),
+
+and
+
+r_i(T_i,K)
+=
+\\frac{d_i(0,K)}{u_i'(T_i)}.
+\\tag{2}
+
+Under the stated assumptions, zero hours are the unique optimal choice whenever , whereas optimal labor supply is strictly positive whenever .
+
+Thus, is the critical hourly wage for labor-market participation. At precisely this wage, the worker has not yet begun to supply positive hours.
+
+Knowledge of the derivative at zero alone is insufficient to rule out a superior choice at a strictly positive number of hours in the absence of concavity or comparable global conditions.
+
+Proposition 1. Transfer Payments and Labor-Market Participation.
+
+Holding , the time endowment, and outside opportunities fixed, if is independent of , then
+
+\\frac{\\partial r_i}{\\partial T_i}
+=
+-
+\\frac{
+d_i(0,K)u_i''(T_i)
+}{
+\[u_i'(T_i)\]^2
+}
+>0.
+\\tag{3}
+
+Proof. The result follows directly by differentiating equation (2).
+
+As nonlabor income increases, an additional unit of wage income generates less consumption utility. A higher hourly wage is therefore required to compensate for the same loss of leisure and work-related disutility.
+
+If transfer payments also alter caregiving obligations, the value of leisure, or alternative employment opportunities, the numerator in equation (2) may change as well, and the sign of the comparative-static effect must be reassessed.
+
+### 3\. From Individual Choice to Market Supply
+
+### 3.1. Interior Labor Supply and Wage Responses
+
+Let denote the worker's optimal labor supply.
+
+When the optimal choice is interior, the marginal consumption utility generated by the last hour of work exactly compensates for the net marginal utility cost incurred by the worker:
+
+w u_i'(T_i+wq_i)
+=
+d_i(q_i,K).
+\\tag{4}
+
+In equation (4), the wage affects both labor compensation and consumption. For a given number of hours, the equation is implicit in the wage.
+
+Even if each wage corresponds to a unique optimal labor supply, it does not follow that each quantity of labor corresponds to a unique wage.
+
+To clarify this point, define consumption at an interior solution as
+
+c_i=T_i+wq_i,
+
+and impose the additional condition .
+
+Implicit differentiation of equation (4) gives
+
+\\begin{aligned}
+\\frac{\\partial q_i^s}{\\partial w}
+&=
+-
+\\frac{
+u_i'(c_i)+wq_i u_i''(c_i)
+}{
+U_{iqq}
+},
+\\\\\[8pt\]
+\\frac{\\partial q_i^s}{\\partial T_i}
+&=
+-
+\\frac{
+w u_i''(c_i)
+}{
+U_{iqq}
+}.
+\\end{aligned}
+\\tag{5}
+
+For positive wages, the second expression is negative.
+
+In the first expression, the two terms in the numerator have opposite signs. Individual labor supply is locally upward-sloping whenever
+
+u_i'(c_i)+wq_i u_i''(c_i)>0.
+
+If the income effect is sufficiently strong, however, the labor supply curve may bend backward.
+
+This paper therefore treats the strict monotonicity of inverse market supply as an independent assumption. Section 8 presents a special case in which this property follows directly from individual optimization.
+
+### 3.2. Who Enters the Market First?
+
+Suppose there is a finite number of worker types, each with population weight . Let exogenous income be given by
+
+T_i=\\tau_i+T,
+
+where denotes a common transfer payment and denotes other predetermined income.
+
+Assume that labor hours can be aggregated under a common standard. Aggregate market supply and total labor capacity are then
+
+S(w;T,K)
+=
+\\sum_i m_i q_i^s(w,\\tau_i+T,K),
+
+and
+
+Q=\\sum_i m_iQ_i.
+
+Define inverse labor supply over the positive-supply region. At the origin, take the limit as positive hours approach zero, assuming that this limit exists.
+
+By equation (2), no worker participates at a wage that is less than or equal to every worker type's reservation wage. Once the wage exceeds the lowest reservation wage, aggregate labor supply becomes positive.
+
+Consequently,
+
+\\begin{aligned}
+w^s(0,T,K)
+&=
+\\inf\\{w:S(w;T,K)>0\\}
+\\\\
+&=
+\\min_i r_i(\\tau_i+T,K).
+\\end{aligned}
+\\tag{6}
+
+Corollary. If all worker types satisfy Proposition 1, an increase in the common transfer payment strictly raises the market-entry threshold in a market with finitely many worker types.
+
+To see this, consider the worker type with the lowest reservation wage after the increase in income. Its new reservation wage is strictly higher than its own previous reservation wage, which was no lower than the previous market-entry threshold.
+
+When the identity of the worker type determining the threshold changes, the market-entry threshold may fail to be differentiable.
+
+For a continuously heterogeneous population, the essential infimum of the reservation-wage distribution should be used, disregarding exceptions of zero measure.
+
+In this case, an increase in every individual's reservation wage need not imply a strict increase in the lower endpoint of the distribution.
+
+Observing average wages alone is therefore particularly uninformative when assessing whether a market is at risk of ceasing to function altogether.
+
+### 4\. From Essential Service Needs to Effective Demand
+
+### 4.1. The Maximum Payment for an Additional Hour of Labor
+
+Let denote the total effective labor hours purchased in the market, and let
+
+Y=F(q,K)
+
+denote the quantity of services meeting the required quality standard.
+
+Initially, assume .
+
+For a given level of capital, let denote the marginal payment obtainable for an additional unit of service, and let denote variable costs other than wages and the fixed costs of already deployed capital.
+
+Under the baseline assumptions of competitive output pricing and homogeneous labor, inverse labor demand can be expressed as
+
+w^d(q,K)
+=
+p(F(q,K),K)F_q(q,K)
+-
+C_q(q,K).
+\\tag{7}
+
+For example, a price-taking firm compares the additional revenue and additional costs associated with an increase in output at a given output price. Substituting the market-clearing service price then produces the expression in equation (7).
+
+The functions and must adequately represent the industry's efficient allocation of resources.
+
+If an individual firm recognizes that expanding output will reduce the price received on all its sales, marginal revenue must be used instead. Direct substitution of the market price would otherwise overstate the maximum willingness to pay for labor.
+
+In public procurement, the contractual marginal payment may be used, provided that actual budgetary appropriations and procurement quantities support the arrangement.
+
+If employment taxes, platform commissions, or other payment wedges exist, all payments must first be converted into the hourly wage actually received by workers before they can be compared with the supply side.
+
+### 4.2. Aggregating Private and Public Payments
+
+Suppose a care facility employs caregivers. Residents pay 60 monetary units for an hour of care, while the government provides an additional subsidy of 20 units for that same hour.
+
+Ignoring other costs, the facility receives a total of 80 units for the hour of service.
+
+These amounts can be added because both payments finance the same unit of service.
+
+By contrast, suppose a hospital and an elderly care facility recruit workers independently. The hospital is willing to pay 60 units for one hour of labor, while the care facility is willing to pay 20 units for another hour.
+
+The two institutions do not jointly offer 80 units for a single hour of labor.
+
+For buyers recruiting independently in the same labor market, the quantities demanded must first be added at each wage:
+
+D(w,K)
+=
+D_p(w,K)+D_g(w,K),
+
+where the subscripts denote private and public demand, respectively.
+
+Inverse labor demand can then be obtained over the region in which aggregate demand is invertible.
+
+If a public subsidy is already incorporated into the service price, it must not be counted again.
+
+Budget ceilings, procurement quotas, and contractual rules may introduce kinks into the effective demand curve.
+
+### 4.3. The Operational Meaning of Essential Services
+
+Define as the minimum quantity of qualifying services that must be provided within a given period.
+
+For example, may represent the total amount of adequate care required during a specified overnight period.
+
+The minimum service target must be determined independently from service requirements. It cannot be inferred retrospectively from observed market transaction volumes.
+
+This paper allows minimum service requirements to diverge from actual purchasing power. Households may be unable to afford necessary care, while institutions may face fixed budgets.
+
+Under such circumstances, genuine social need and insufficient effective demand can coexist.
+
+If purchasers can increase payments without limit as essential services approach interruption, however, the assumption of a finite upper bound on initial willingness to pay must be reconsidered.
+
+### 5\. When Does the Market Break Down?
+
+### 5.1. A Complete Classification of Equilibria
+
+For given values of , restrict wages to nonnegative values.
+
+Assume that inverse labor supply and inverse labor demand are continuous on , that inverse supply is strictly increasing, and that inverse demand is strictly decreasing.
+
+Here, denotes a fixed upper bound on labor supply, and denotes the minimum hourly wage required for the market to reach that capacity.
+
+All endpoints are interpreted using one-sided limits, and willingness to pay and compensation requirements are expressed on a consistent basis.
+
+Define the compensation gap as
+
+\\Phi(q,T,K)
+=
+w^s(q,T,K)-w^d(q,K).
+\\tag{8}
+
+The compensation gap is strictly increasing in labor hours.
+
+A negative value indicates that purchasers are willing and able to pay more than the compensation required by workers. A positive value indicates that the compensation required for an additional hour of labor exceeds purchasers' willingness to pay.
+
+At zero labor hours, the analysis concerns the marginal limit. Jobs involving minimum shift lengths require separate treatment.
+
+Theorem 1. The Three Regimes of Market Transaction Volume.
+
+Under the stated assumptions, the competitive equilibrium quantity of labor in a capacity-constrained market is unique and satisfies
+
+q^\*=
+\\begin{cases}
+0,
+& \\Phi(0,T,K)\\geq 0,\\\\\[4pt\]
+q^\\circ,
+& \\Phi(0,T,K)<0<\\Phi(Q,T,K),\\\\\[4pt\]
+Q,
+& \\Phi(Q,T,K)\\leq 0,
+\\end{cases}
+\\tag{9}
+
+where is the unique interior solution to
+
+\\Phi(q,T,K)=0.
+
+Proof.
+
+If , strict monotonicity implies that for every strictly positive quantity of labor. No positive transaction volume can therefore satisfy the marginal conditions on both sides of the market simultaneously.
+
+Within the nonnegative wage domain, any wage satisfying
+
+w^d(0)\\leq w\\leq w^s(0)
+
+can support a zero-transaction equilibrium.
+
+The equilibrium quantity is unique, although the equilibrium wage need not be.
+
+If
+
+\\Phi(0)<0<\\Phi(Q),
+
+continuity and the intermediate value theorem establish the existence of an interior root. Strict monotonicity establishes its uniqueness.
+
+The equilibrium wage equals both inverse supply and inverse demand at that quantity.
+
+If , then at every interior quantity.
+
+At the wage
+
+w^d(Q)\\geq w^s(Q),
+
+labor supply reaches capacity, and purchasers are willing to acquire hours of labor. This uses the conventional interpretation of inverse demand, under which the quantity demanded at this wage is exactly .
+
+These three cases exhaust all possibilities.
+
+### 5.2. The Meaning and Limits of Market Breakdown
+
+This paper refers to the first regime as market breakdown.
+
+If the parameters responsible for breakdown change continuously, the equilibrium quantity may decline smoothly to zero. The term itself does not imply a discontinuous transition, multiple equilibria, or hysteresis.
+
+The third regime likewise lacks an interior intersection between supply and demand, yet it features the maximum feasible transaction volume.
+
+The absence of an interior equilibrium alone is therefore insufficient to distinguish these two extremes.
+
+Their policy implications are also fundamentally different.
+
+In the zero-transaction regime, restoring market activity requires changing the compensation gap at the origin.
+
+In the full-capacity regime, even if higher wages fail to eliminate labor shortages, the predetermined capacity cannot increase. Possible responses include expanding the pool of qualified workers, reorganizing shifts, or reducing the human labor required per unit of service.
+
+### 6\. How AI Capital Changes Market Equilibrium
+
+### 6.1. Work Experience and Production Complementarity
+
+From equation (2), holding and fixed, the partial derivative of an individual's reservation wage with respect to capital is
+
+\\begin{aligned}
+\\frac{\\partial r_i}{\\partial K}
+&=
+-\\frac{b_{iqK}(0,K)}{u_i'(T_i)}
+\\\\\[6pt\]
+&=
+-
+\\frac{
+g_i''(e_i)e_{iK}e_{iq}
++
+g_i'(e_i)e_{iqK}
+}{
+u_i'(T_i)
+}.
+\\end{aligned}
+\\tag{10}
+
+The terms on the right-hand side are evaluated at .
+
+Whenever at the origin, capital reduces the initial marginal loss of work-experience utility or increases the initial marginal gain from working.
+
+The work itself may nevertheless remain physically or psychologically demanding.
+
+If the same condition holds at an interior optimum, equation (4) implies
+
+\\frac{\\partial q_i^s}{\\partial K}
+=
+-\\frac{b_{iqK}}{U_{iqq}}
+>0.
+
+A condition that holds only at the origin, however, is insufficient to determine labor supply over the entire working day.
+
+On the demand side, differentiating equation (7) with respect to capital yields
+
+\\begin{aligned}
+w^d_K
+={}&pF_{qK}
+\\\\
+&+(p_YF_K+p_K)F_q
+\\\\
+&-C_{qK}.
+\\end{aligned}
+\\tag{11}
+
+All terms are evaluated at the corresponding output and labor quantities.
+
+The first term captures production complementarity. The second incorporates changes in service prices resulting from increased output, together with any direct effect of capital on the payment received per unit of service. The final term reflects changes in the other costs associated with an additional hour of labor.
+
+Even if , a decline in output prices may offset the productivity gain.
+
+Positive production complementarity directly implies an increase in demand-side willingness to pay only under additional conditions, such as a fixed payment per unit of service and .
+
+### 6.2. The Capital Threshold for Restoring Market Transactions
+
+Theorem 2. The Market Recovery Threshold.
+
+Hold fixed.
+
+Suppose that the conditions of Theorem 1 hold at every capital level in , and that is jointly continuous in .
+
+Define
+
+G(K)=\\Phi(0,T,K).
+
+If is strictly decreasing and
+
+G(K_0)\\geq 0>G(K_1),
+
+then there exists a unique
+
+K_c\\in\[K_0,K_1)
+
+such that
+
+G(K_c)=0.
+
+Within the specified interval, market transaction volume is zero whenever and strictly positive whenever .
+
+In the latter case, equilibrium is interior if and only if
+
+\\Phi(Q,T,K)>0.
+
+Proof.
+
+The intermediate value theorem and strict monotonicity establish the existence and uniqueness of the root, together with the signs of on either side.
+
+Theorem 1 then provides the corresponding equilibrium classification.
+
+Furthermore, since
+
+\\Phi(Q,T,K_c)
+>
+\\Phi(0,T,K_c)
+=
+0,
+
+continuity guarantees that equilibrium is interior immediately after the capital threshold is crossed.
+
+Simultaneous improvements on both sides of the market provide a sufficient condition for the compensation gap to narrow. Improvements on either side alone can also restore positive transactions, provided that they are large enough to reverse the sign of the net gap.
+
+Even if everywhere, market recovery need not occur at any finite capital level.
+
+For example, if
+
+G(K)=\\frac{1}{1+K},
+
+no finite amount of capital can restore positive market transactions.
+
+The condition that the gap actually crosses zero must therefore be verified separately.
+
+### 6.3. Local Comparative Statics
+
+At a differentiable interior equilibrium satisfying ,
+
+\\frac{dq^\*}{dK}
+=
+-\\frac{\\Phi_K}{\\Phi_q}.
+
+Consequently, when capital improves conditions on both the supply and demand sides, equilibrium labor hours increase. The equilibrium wage, however, may either rise or fall.
+
+At the recovery threshold, if is continuously differentiable in a neighborhood of the threshold and
+
+G_K<0,\\qquad G_T>0,
+
+then
+
+\\frac{dK_c}{dT}
+=
+-\\frac{G_T}{G_K}
+>0.
+
+This result holds the payment system fixed. If transfer payments simultaneously alter demand for services, the effect represented by must be recalculated.
+
+### 7\. After Market Recovery, Are Essential Services Adequately Provided?
+
+### 7.1. The Minimum Service Provision Criterion
+
+Assume that tasks not fully automated continue to require human labor, so that
+
+F(0,K)=0,
+
+and that is continuous and strictly increasing in .
+
+Define equilibrium service output as
+
+Y^\*(K)=F(q^\*(K),K).
+
+For an exogenous minimum service target , the first step is to examine maximum productive capacity.
+
+If
+
+F(Q,K)<\\bar Y,
+
+the target remains unattainable even when all qualified workers supply their maximum feasible hours.
+
+If
+
+F(Q,K)\\geq\\bar Y,
+
+there exists a unique quantity of labor required to meet the target,
+
+q_{\\min}(K)\\in(0,Q\],
+
+satisfying
+
+F(q_{\\min}(K),K)=\\bar Y.
+\\tag{12}
+
+Proposition 2. The Essential Service Provision Criterion.
+
+Under the conditions of Theorem 1, if the minimum service target is technologically attainable, then
+
+Y^\*(K)\\geq\\bar Y
+\\quad\\Longleftrightarrow\\quad
+\\Phi(q_{\\min}(K),T,K)\\leq 0.
+\\tag{13}
+
+Proof.
+
+Since the production function is strictly increasing in labor input,
+
+Y^\*(K)\\geq\\bar Y
+
+is equivalent to
+
+q^\*\\geq q_{\\min}(K).
+
+In the zero-transaction regime, the compensation gap is strictly positive at every positive labor quantity.
+
+At an interior equilibrium, the strictly increasing compensation gap equals zero precisely at the equilibrium quantity. Accordingly, a labor quantity does not exceed the equilibrium quantity if and only if its corresponding compensation gap is nonpositive.
+
+In the full-capacity regime, the compensation gap is nonpositive throughout the feasible interval, and all technologically attainable service targets are therefore satisfied.
+
+The equivalence follows.
+
+### 7.2. Why the Two Thresholds Are Distinct
+
+Over the capital interval specified in Theorem 2, equilibrium labor hours are continuous in capital.
+
+More specifically, suppose . The corresponding sequence of equilibrium labor quantities lies within the compact interval .
+
+By equation (9) and the joint continuity of the compensation gap, the limit of any convergent subsequence satisfies the equilibrium conditions at .
+
+Because the equilibrium quantity is unique, the entire sequence converges to .
+
+It follows that is continuous.
+
+Since
+
+Y^\*(K_c)=0<\\bar Y,
+
+there must exist an interval immediately to the right of in which
+
+0<Y^\*(K)<\\bar Y.
+
+If the service target is attained at some capital level within the interval under consideration, define
+
+K_g
+=
+\\min\\left\\{
+K\\in\[K_0,K_1\]:
+Y^\*(K)\\geq\\bar Y
+\\right\\}.
+\\tag{14}
+
+It necessarily follows that
+
+K_g>K_c.
+
+If is nonmonotonic, represents only the first capital level at which the service target is attained.
+
+If the target is not attained anywhere within the specified interval, does not exist within that interval.
+
+If machines can already produce services at zero human labor input, the separation result requires only that
+
+Y^\*(K_c)<\\bar Y.
+
+If the minimum service target is already satisfied without human labor, restoring human labor-market transactions is unnecessary.
+
+### 7.3. Technology Also Changes the Labor Input Required
+
+Over a differentiable interior region satisfying ,
+
+\\frac{dq_{\\min}}{dK}
+=
+-\\frac{F_K}{F_q},
+
+while
+
+\\frac{dY^\*}{dK}
+=
+F_q\\frac{dq^\*}{dK}+F_K.
+
+Even if actual labor hours decline, the service shortfall can shrink if the number of hours required to meet the service target declines more rapidly.
+
+Evaluating the effectiveness of technology therefore requires simultaneous measurement of qualifying service output, unmet service needs, and human labor input.
+
+### 8\. A Reproducible Numerical Example
+
+### 8.1. Deriving the Supply Curve from Individual Optimization
+
+Consider a homogeneous population of workers with a total mass of one, each subject to a maximum labor supply of four hours, with .
+
+Let
+
+T=80,\\qquad 0\\leq K\\leq 4.
+
+The following numerical values are expressed in normalized units and serve solely to illustrate the mechanisms of the model.
+
+Assume logarithmic consumption utility,
+
+u(c)=\\ln c,
+
+linear leisure utility,
+
+v(h)=0.05h,
+
+and work-experience utility given by
+
+b(q,K)
+=
+-\\left(
+\\frac{1}{10+K}-0.05
+\\right)q.
+
+Throughout the entire capital interval, the marginal utility of the work experience remains negative.
+
+After removing constants that do not affect the worker's choice, the optimization problem becomes
+
+\\max_{q\\in\[0,4\]}
+\\left\[
+\\ln(80+wq)-\\frac{q}{10+K}
+\\right\].
+
+At a zero wage, the worker chooses zero hours. At any positive wage, the objective function is strictly concave.
+
+The first-order condition for an interior optimum is
+
+\\frac{w}{80+wq}
+=
+\\frac{1}{10+K}.
+
+Assuming a payment of one monetary unit per unit of service and zero other variable costs, specify inverse labor supply, the production function, and inverse labor demand as follows:
+
+w^s(q,K)=\\frac{80}{10+K-q},F(q,K)=(6+K)q-\\frac{q^2}{2},w^d(q,K)=6+K-q.
+
+Inverse labor supply is strictly increasing, while inverse labor demand is strictly decreasing.
+
+At the capacity constraint, the compensation gap is
+
+\\Phi(4,80,K)
+=
+\\frac{80}{6+K}-(2+K).
+
+Even at , this expression remains positive, taking a value of 2.
+
+Consequently, whenever positive transactions are restored, the equilibrium is interior.
+
+Let
+
+z=K-q.
+
+The intersection of the supply and demand curves requires
+
+(10+z)(6+z)=80.
+
+Discarding the infeasible root yields
+
+K_c=\\sqrt{84}-8\\approx1.165,
+
+and
+
+q^\*(K)=\\max\\{0,K-K_c\\}.
+
+### 8.2. Two Distinct Thresholds in the Same Market
+
+Set the minimum service target to
+
+\\bar Y=12.
+
+Whenever market transaction volume is positive, the equilibrium wage is
+
+w^\*=6+K_c\\approx7.165.
+
+Equilibrium service output is given by
+
+Y^\*(K)
+=
+\\frac{(6+K)^2-(6+K_c)^2}{2},
+\\qquad K>K_c.
+
+Solving for the capital level at which equilibrium service output reaches the minimum target yields
+
+K_g
+=
+\\sqrt{24+(6+K_c)^2}-6
+\\approx2.680.
+
+The resulting market outcomes are summarized below.
+
+| Capital | Entry wage | Initial willingness to pay | Equilibrium labor hours | Qualifying service output | Service status  |
+| ------- | ---------- | -------------------------- | ----------------------- | ------------------------- | --------------- |
+| 0       | 8.000      | 6.000                      | 0                       | 0                         | No transactions |
+| 1       | 7.273      | 7.000                      | 0                       | 0                         | No transactions |
+| 2       | 6.667      | 8.000                      | 0.835                   | 6.330                     | Below target    |
+| 3       | 6.154      | 9.000                      | 1.835                   | 14.830                    | Target met      |
+| 4       | 5.714      | 10.000                     | 2.835                   | 24.330                    | Target met      |
+
+If is instead treated as a variable parameter, the initial compensation gap becomes
+
+\\Phi(0,T,K)
+=
+\\frac{T}{10+K}-(6+K).
+
+For a fixed capital level, the critical income at which the market enters the zero-transaction regime is
+
+T_c(K)=(10+K)(6+K).
+
+For instance, at , holding all other conditions fixed, an income of 96 brings the market precisely to the breakdown boundary.
+
+This numerical threshold depends on the assumed payment arrangements and preferences. It cannot be interpreted as an appropriate real-world transfer-payment standard.
+
+At , maximum productive capacity is
+
+F(4,2)=24,
+
+twice the minimum service target.
+
+Meeting the target requires only
+
+q_{\\min}(2)
+=
+8-\\sqrt{40}
+\\approx1.675
+
+hours of labor, yet actual equilibrium labor supply is approximately 0.835 hours.
+
+Technological capacity is therefore sufficient, but the amount of labor that can be mobilized under the prevailing payment arrangements is not.
+
+When capital increases to , service provision reaches the required level, even though the equilibrium wage remains unchanged.
+
+An analysis based solely on the wage series would fail to detect this improvement.
+
+### 9\. Model Boundaries and Empirical Testing
+
+### 9.1. Minimum Shift Lengths and Task Composition
+
+If employment requires training, commuting, or the completion of a minimum-length shift, participation must be evaluated by comparing the net utility gain from an entire work period with the utility of nonparticipation.
+
+Let
+
+\\mathcal L_i\\subseteq\[\\Delta_i,Q_i\]
+
+denote the feasible set of strictly positive working hours, where , and let denote a fixed participation cost measured in utility units.
+
+If the feasible set is compact and utility is continuous, the participation threshold becomes
+
+\\begin{aligned}
+r_i^{\\mathrm{shift}}
+=
+\\inf\\Big\\{w\\geq0:\\
+\\max_{q_i\\in\\mathcal L_i}
+\\big\[
+&U_i(q_i;w,T_i,K)
+\\\\
+&-U_i(0;w,T_i,K)
+-f_i
+\\big\]
+\\geq0
+\\Big\\}.
+\\end{aligned}
+
+When only one permissible shift length exists, participation can be determined by directly comparing the utility of completing that shift with the utility of not working.
+
+When several shift lengths are available, the shortest shift may be the least attractive option because fixed participation costs are spread over fewer hours.
+
+If equilibrium labor supply changes discontinuously, the restoration of market transactions and the attainment of the minimum service target may occur simultaneously.
+
+Within a single occupation, different tasks, such as lifting, recordkeeping, communication, and on-site judgment, may respond differently to technological change.
+
+Let denote the proportion of task that is automated.
+
+Task reorganization can affect both and through changes in .
+
+If different skills or working periods are not mutually substitutable, separate service constraints must be imposed for each relevant category.
+
+An abundance of daytime labor cannot compensate for an unstaffed night shift.
+
+### 9.2. Capital Adoption and Institutional Boundaries
+
+Theorem 2 assumes that capital has already been deployed.
+
+Even when fixed acquisition costs do not enter the maximum payment per labor hour, they still influence whether an institution adopts the equipment in the first place.
+
+Let denote the set of capital levels that can feasibly be implemented under prevailing financing, budgetary, training, and deployment constraints.
+
+The minimum service target is implementable only if there exists some
+
+K\\in\\mathcal K_{\\mathrm{feas}}
+
+such that
+
+Y^\*(K)\\geq\\bar Y.
+
+If capital expenditure crowds out funding available for wages, inverse labor demand must be reassessed accordingly.
+
+Family caregiving, voluntary services, and direct public provision may also satisfy part of the overall demand.
+
+If these sources of service are exogenous and do not crowd out market labor supply, their qualifying output may be deducted from the service target.
+
+If the same individuals allocate their time between paid and unpaid work, however, the two activities must be modeled jointly.
+
+When the public sector hires workers at the prevailing common wage, its labor demand is already incorporated into aggregate market demand and must not be counted twice.
+
+### 9.3. Testable Predictions
+
+Institution-level data from staggered deployments of assistive technologies can be used to investigate the model's empirical implications.
+
+Relevant variables include:
+
+* Shift acceptance rates at a given wage offer;
+
+* Minimum acceptable hourly wages for different shifts;
+
+* Qualifying service output per hour of labor;
+
+* Institutions' actual maximum willingness to pay;
+
+* The number of essential shifts that remain unstaffed.
+
+When comparing conditions before and after technological deployment, researchers should account for workforce composition, service difficulty, budgetary conditions, and pre-deployment trends.
+
+If assistive technologies are preferentially deployed at institutions experiencing the most severe labor shortages, simple before-and-after comparisons will not identify the causal effect of technology.
+
+### 10\. Conclusion
+
+As basic income security increases, the compensation required by the first worker willing to accept a shift, together with the maximum payment that service providers can afford, determines whether the labor market can operate at all.
+
+Ensuring adequate provision of essential services requires additional information: how much compensation is needed to staff the last essential shift, who is willing and able to finance that compensation, and whether investment in equipment can reduce the amount of human labor required.
+
+The two thresholds correspond to distinct policy questions.
+
+The first concerns whether technology can restore positive market transactions.
+
+The second concerns whether the resulting equilibrium can deliver enough essential services.
+
+When evaluating the effectiveness of market recovery, the most important outcome to monitor is the extent to which essential services remain unprovided under conditions of sustainable financing and voluntary labor-market participation.
+
