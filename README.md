@@ -411,3 +411,35 @@ In seeking to transform society, we remain part of the very processes through wh
 
 
 
+Selected Research Propositions and Open Questions
+部分研究命题与开放问题
+The following propositions and questions provide entry points into the specific research contained in this repository. They represent hypotheses, analytical frameworks, institutional proposals, and open research questions at different stages of development.
+以下命题与问题构成本仓库具体研究内容的部分入口，包含处于不同发展阶段的理论假说、分析框架、制度构想与开放问题。
+Research propositions and questions
+研究命题与问题
+Can social evolution be systematically analyzed through state dynamics, structural dynamics, and the endogenous evolution of governing rules?
+能否从状态动力学、结构动力学与演化规则的内生变化三个层次系统性地研究社会演化？
+How does heterogeneous reflexivity constrain the predictability of social systems?
+主体的异质反身性如何限制社会系统的可预测性？
+Is organizational restructuring an independent threshold for large-scale AI-driven labor substitution?
+组织结构重构是否构成人工智能大规模替代劳动的独立门槛？
+Under what conditions will AI become the primary coordinator of human cognitive contributions?
+在什么条件下，人工智能将成为人类认知贡献的主要组织者？
+Can essential labor markets cease to support positive trade despite persistent social demand?
+必要劳动市场能否在社会需求持续存在的情况下失去正交易量均衡？
+Can a dual payment system combining money and scarce human recognition sustain voluntary human participation in a post-work society?
+货币与稀缺的人类认可构成的二维支付机制，能否维持后劳动社会中的自愿参与？
+Can AI-assisted epistemic auditing enable collective decision-making at population scale?
+人工智能辅助的认知审计能否支持超大规模人口的集体决策？
+Can highly capable governance coexist with strongly protected individual boundaries?
+强大的社会治理能力与受到严格保护的个体边界能否长期共存？
+How can artificial societies be used to discover institutional mechanisms through automated experimentation?
+如何利用人工社会与自动化实验发现制度运行机制？
+What happens when scientific knowledge production becomes independent of human cognitive labor?
+当科学知识生产逐渐脱离人类认知劳动时，会发生什么？
+Can rational agents sharing epistemic principles nevertheless exhibit persistent and irreducible disagreement?
+遵循相同认识论原则的理性主体能否依然存在持久且不可消除的认知分歧？
+How can a civilization preserve its capacity for self-understanding and self-correction as its constituent technologies and agents evolve?
+当技术与构成文明的主体自身不断变化时，文明如何维持自我认识与自我纠错的能力？
+The repository contains additional theoretical explorations, mathematical models, philosophical investigations, and speculative scenarios beyond the topics listed above.
+The complete collection is substantially broader than this introductory overview.
