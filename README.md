@@ -9,7 +9,6 @@ Interdisciplinary Research on Social Systems, Artificial Intelligence, and the F
 
 An open and evolving collection of research papers, theoretical frameworks, mathematical models, institutional designs, thought experiments, and philosophical essays.
 
-
 ---
 
 01. About This Repository | 关于本仓库
@@ -54,7 +53,27 @@ The works vary in maturity, methodology, and underlying assumptions. Some develo
 
 The collection is continuously revised and expanded.
 
-
+Historical Context and Research Motivation
+历史背景与研究动机
+本仓库建立于人工智能革命加速发展的历史时期。大量收录于此的文章形成并发表于2026年。
+在这一时期，人工智能已经展现出改变知识生产、经济活动与社会组织方式的巨大潜力，而其对人类社会长期结构的影响仍然远未充分展开。
+本仓库的一项重要研究目标，是尝试在人类社会发生大规模结构性变化之前，理解这些变化可能发生的内在机制，推演其不同的演化路径，并提前探索可能需要的理论工具、社会制度与文明架构。
+这些研究尤其关注技术进步所产生的高阶效应、跨系统反馈与长期结构性后果。
+例如，当人工智能大规模替代人类劳动时，值得研究的问题远远超出了就业与收入分配的范畴。劳动长期承担着组织社会成员、赋予个体身份、建立社会关系、分配社会地位、传递知识与维持社会参与等多种功能。
+当劳动的生产性功能逐渐被机器接管时，其他功能将由什么机制承担？这些功能之间是否可能发生大规模解耦？新的社会结构又将如何形成？
+类似的问题同样存在于科学研究、教育、政治、文化、家庭、社会治理与人类自身的演化之中。
+本仓库尝试将这些问题置于一个相互关联的复杂适应系统中加以研究，并保留这一研究过程中的原始判断、理论探索、未来推演、制度构想与观点修正。
+对于未来的研究者而言，这些材料也可以作为理解人工智能革命早期人类如何认识、想象和尝试塑造自身未来的历史记录。
+English
+This repository was established during a period of accelerating progress in artificial intelligence. A substantial portion of the works collected here was developed and published in 2026.
+At this historical juncture, artificial intelligence had already demonstrated considerable potential to transform knowledge production, economic activity, and social organization, while many of its long-term structural consequences remained unrealized.
+A major objective of this research is to investigate the underlying mechanisms of potential large-scale social transformations before they fully unfold, explore alternative evolutionary trajectories, and develop theoretical tools, institutional arrangements, and civilizational architectures that may become necessary under future conditions.
+Particular attention is given to higher-order effects, cross-system feedback, and long-term structural consequences of technological progress.
+For example, the large-scale substitution of human labor by artificial intelligence raises questions extending far beyond employment and income distribution. Labor has historically performed multiple functions, including social coordination, identity formation, relationship building, status allocation, knowledge transmission, and participation in collective life.
+As machines increasingly assume the productive functions of labor, what mechanisms might sustain its remaining functions? Could these functions become extensively decoupled? How might new social structures emerge?
+Similar questions arise in science, education, politics, culture, family structures, governance, and the evolution of humanity itself.
+This repository investigates these interconnected questions within the broader framework of complex adaptive systems. It also preserves the original arguments, theoretical explorations, prospective analyses, institutional proposals, and subsequent revisions developed throughout this process.
+For future researchers, these materials may additionally serve as a historical record of how human beings understood, imagined, and attempted to shape their own future during the early stages of the AI revolution.
 ---
 
 02. Fundamental Perspective | 基本研究视角
